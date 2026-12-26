@@ -20,11 +20,11 @@
   },
   "homepage": "https://github.com/FelixIsaac/shelflife#readme",
   "dependencies": {
-    "spectrum-ts": "12.8.0"
+    "spectrum-ts": "12.18.0"
   },
   "devDependencies": {
-    "@types/node": "26.6.2",
-    "typescript": "7.0.2"
+    "@types/node": "26.6.12",
+    "typescript": "7.1.2"
   },
   "private": true
 }
